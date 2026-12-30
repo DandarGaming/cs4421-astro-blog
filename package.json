@@ -21,7 +21,7 @@
     "@astrojs/node": "^11.1.15",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.8",
-    "@supabase/supabase-js": "^2.120.0",
+    "@supabase/supabase-js": "^2.121.0",
     "astro": "^7.5.3",
     "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
